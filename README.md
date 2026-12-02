@@ -1,6 +1,8 @@
 Hybrate Texture VCO for Eurorack.
 
 3 virtual squarewave oscillators sent to a XOR gate , output thru a VCA.
+the 3 oscillators are tuned with a single knob and 1v/Oct CV input. and 1 is detuned down and another detuned up using knob and CV input.
+detune in voltage should be 0-5v. 1v/oct -5v to +5v.
 
 XOR out is the square wave before the VCA. XOR in is the forth input of the XOR gate. 
 
