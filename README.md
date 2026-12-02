@@ -2,7 +2,11 @@ Hybrate Texture Synth Voice for Eurorack.
 
 3 virtual squarewave oscillators sent to a XOR gate , output thru a VCA.
 
+XOR out is the square wave before the VCA. XOR in is the forth input of the XOR gate. 
+
 Sync resets the phase of all 3 squarewaves.
+
+Amp out is a buffered version of the Amp in (buffered mult)
 
 Using AVR16DD14 (1 euro) and a TL072 dual opamp.
 
