@@ -1,4 +1,4 @@
-Hybrate Texture Synth Voice for Eurorack.
+Hybrate Texture VCO for Eurorack.
 
 3 virtual squarewave oscillators sent to a XOR gate , output thru a VCA.
 
