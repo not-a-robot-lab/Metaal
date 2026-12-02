@@ -1,11 +1,7 @@
 Hybrate Texture Synth Voice for Eurorack.
 
-3 virtual squarewave oscillators sent to a XOR gate together with an envelope, output to the DAC that is going thru an Integrator.
+3 virtual squarewave oscillators sent to a XOR gate , output thru a VCA.
 
-Using AVR16DD14 (1 euro) internal 10bit DAC and a TL072 dual opamp.
+Using AVR16DD14 (1 euro) and a TL072 dual opamp.
 
-* mode 1: (finished) each oscillator have a pot for pitch
-* mode 2: (unfinished) all oscillator pitch with pot 1, spread frequencies by pot 2. 1voct pitch CV in.
-* mode 3: not implemented
-
-thinking about desoldering the modes switch and leave it out.
+Amp CV is sent to an internal comparator in the avr16DD14 to check if it is near ground. then the output is made silent so the VCA does not need to be calibrated.
